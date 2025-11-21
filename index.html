@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Clock with Alarm</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Digital Clock</h1>
+    <div id="clock">12:00:00 AM</div>
+
+    <h2>Set Alarm</h2>
+    <div class="alarm-set">
+        <select id="hours"></select> :
+        <select id="minutes"></select> :
+        <select id="seconds"></select>
+        <select id="ampm">
+            <option value="AM">AM</option>
+            <option value="PM">PM</option>
+        </select>
+        <button id="set-alarm">Set Alarm</button>
+        <button id="clear-alarm">Clear Alarm</button>
+    </div>
+
+    <div id="alarms-list"></div>
+
+    <div id="alarm-controls" style="display:none; margin-top:20px;">
+        <button id="stop-alarm">Stop Alarm</button>
+        <button id="snooze-alarm">Snooze 1 min</button>
+    </div>
+
+    <audio id="alarm-sound" src="my_alarm.mp3" preload="auto"></audio>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
